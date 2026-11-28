@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6470F0"/><stop offset="1" stop-color="#3A3FB8"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="26" flood-color="#0B1030" flood-opacity="0.35"/></filter>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F3F5F9"/></linearGradient>
+</defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#glow)"/>
+<rect x="100.5" y="100.5" width="823" height="823" rx="184.5" fill="none" stroke="#fff" stroke-opacity="0.12"/>
+<rect x="230" y="250" width="564" height="524" rx="80" fill="url(#card)" filter="url(#sh)"/>
+<rect x="262" y="290" width="500" height="140" rx="40" fill="#FFF1DA"/>
+<circle cx="336" cy="360" r="34" fill="#F5A524"/>
+<rect x="402" y="324" width="300" height="34" rx="17" fill="#D5D9E2"/>
+<rect x="402" y="372" width="190" height="26" rx="13" fill="#E9ECF1"/>
+<circle cx="336" cy="510" r="34" fill="#4C7DF0"/>
+<rect x="402" y="474" width="250" height="34" rx="17" fill="#D5D9E2"/>
+<rect x="402" y="522" width="190" height="26" rx="13" fill="#E9ECF1"/>
+<circle cx="336" cy="660" r="34" fill="#2FBF71"/>
+<rect x="402" y="624" width="300" height="34" rx="17" fill="#D5D9E2"/>
+<rect x="402" y="672" width="150" height="26" rx="13" fill="#E9ECF1"/>
+</svg>

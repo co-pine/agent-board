@@ -1,0 +1,34 @@
+{
+  "name": "agent-board",
+  "private": true,
+  "version": "0.2.0",
+  "description": "macOS menu bar board for Claude, Codex, Cursor and DSH agent sessions",
+  "license": "GPL-3.0-or-later",
+  "author": "co松柏 (https://github.com/co-pine)",
+  "repository": "github:co-pine/agent-board",
+  "type": "module",
+  "packageManager": "pnpm@10.11.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "hook": "node scripts/build-hook.mjs",
+    "tauri": "tauri",
+    "app:dev": "node scripts/build-hook.mjs && tauri dev",
+    "app:build": "node scripts/build-hook.mjs --release && tauri build",
+    "version:bump": "node scripts/bump-version.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.12.5",
+    "lucide-react": "^1.82.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.12.6",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

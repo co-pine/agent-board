@@ -1,0 +1,20 @@
+node_modules/
+dist/
+target/
+src-tauri/binaries/
+src-tauri/gen/
+.DS_Store
+
+# Local tooling and secrets: never commit
+.claude/
+.vscode/
+.idea/
+.env
+.env.*
+*.log
+*.local.json
+
+# Build artefacts
+*.dmg
+src-tauri/icons/android/
+src-tauri/icons/ios/

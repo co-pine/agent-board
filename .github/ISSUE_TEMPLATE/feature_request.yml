@@ -1,0 +1,19 @@
+name: 功能建议 / Feature request
+description: 想要的新功能，或接入新的 agent 工具 / A new feature or a new agent tool
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题 / What problem does it solve
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你的想法 / Proposed solution
+  - type: textarea
+    id: tool
+    attributes:
+      label: 如果是接入新工具 / For a new tool
+      description: 它是否提供 hook / 插件机制？文档链接？能否通过深链接打开某个会话？ / Does it have hooks or plugins? Docs link? Can a session be opened by a deep link?

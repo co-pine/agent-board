@@ -1,0 +1,49 @@
+name: 问题反馈 / Bug report
+description: 某个功能不正常 / Something doesn't work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请确认已更新到最新版本。截图和日志里请去掉私人的项目名、提示词和路径。
+        Please make sure you're on the latest version, and remove private project names, prompts and paths from screenshots and logs.
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么 / What happened
+      description: 实际看到了什么，期望是什么 / What you saw and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: dropdown
+    id: tool
+    attributes:
+      label: 涉及的工具 / Tool
+      multiple: true
+      options: [Claude 桌面版, Claude Code CLI, Codex app, Codex CLI, Cursor, DSH, 与工具无关 / Not tool-specific]
+  - type: input
+    id: version
+    attributes:
+      label: Agent Board 版本 / Version
+      description: 设置页最底部 / Bottom of Settings
+      placeholder: v0.2.0
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS 版本和芯片 / macOS version and chip
+      placeholder: macOS 15.3, Apple M2
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: 诊断日志（可选）/ Diagnostics (optional)
+      description: ~/.agent-board/diagnostics.jsonl 中出问题前后的几行，见 docs/diagnostics.md / A few lines around the time of the problem
+      render: json

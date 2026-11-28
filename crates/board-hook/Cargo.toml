@@ -1,0 +1,15 @@
+[package]
+name = "agent-board-hook"
+version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+edition = "2021"
+
+[[bin]]
+name = "agent-board-hook"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = { workspace = true }
+dirs = { workspace = true }
