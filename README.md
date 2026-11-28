@@ -114,6 +114,10 @@ Cursor 的权限类 hook 把空输出当成“拒绝”，为了不影响 Cursor
 - 点击通知直接跳到对应会话。
 - 正在使用该 agent 所在的 app 时不提醒；可以按工具静音，或开启勿扰。
 
+<p align="center">
+  <img src="docs/images/notification-settings.jpg" width="378" alt="通知设置与发一条测试通知入口">
+</p>
+
 ## 工作原理与隐私
 
 ```

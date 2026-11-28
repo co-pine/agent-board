@@ -97,6 +97,14 @@ Some sessions are not ones you started yourself: Codex subagents, background job
 | <kbd>⌘</kbd><kbd>,</kbd> | Open settings |
 | <kbd>Esc</kbd> | Clear the search, or close the panel |
 
+### Notifications
+
+Agent Board can notify you when a session needs your input or finishes. Click a notification to return to the session.
+
+<p align="center">
+  <img src="docs/images/notification-settings.jpg" width="378" alt="Notification settings with the Send a test notification button">
+</p>
+
 ## How it works and privacy
 
 ```
